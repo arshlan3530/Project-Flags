@@ -1,0 +1,206 @@
+.container {
+  position: relative;
+  align-items: center;
+  height: 100vh;
+}
+.japan-rectrangle {
+  margin: 10px;
+  width: 300px;
+  height: 200px;
+  background-color: white;
+  border: solid black 2px;
+  position: relative;
+  text-align: center;
+}
+.japan-circle {
+  height: 100px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  background-color: red;
+  position: absolute;
+  left: 100px;
+  top: 50px;
+}
+.ukrain-rec {
+  margin: 10px;
+  width: 300px;
+  height: 200px;
+  border: solid 1px;
+  position: relative;
+  background-color: #005bbb;
+  text-align: center;
+  top: -213px;
+  left: 310px;
+  color: white;
+  border: solid black 1px;
+}
+.ukrain-rec-1 {
+  height: 98px;
+  width: 300px;
+  position: absolute;
+  background-color: yellow;
+  top: 102px;
+}
+.latvia-rec {
+  margin: 10px;
+  width: 300px;
+  height: 200px;
+  position: relative;
+  text-align: center;
+  background-color: #9e3039;
+  color: aliceblue;
+  top: -425px;
+  left: 620px;
+  border: solid 1px black;
+}
+.latvia-rec2 {
+  position: absolute;
+  background-color: aliceblue;
+  height: 40px;
+  width: 300px;
+  top: 80px;
+}
+.nigeria-rec {
+  position: relative;
+  height: 200px;
+  width: 300px;
+  background-color: green;
+  margin: 10px;
+  border: black solid 1px;
+  top: -637px;
+  left: 930px;
+}
+.nigeria-rec2 {
+  position: absolute;
+  height: 200px;
+  width: 100px;
+  top: 0px;
+  left: 100px;
+  background-color: white;
+  text-align: center;
+  color: black;
+}
+.peru-rec {
+  position: relative;
+  height: 200px;
+  width: 300px;
+  background-color: #d91023;
+  margin: 10px;
+  border: black solid 1px;
+  top: -637px;
+  left: 0%;
+}
+.peru-rec2 {
+  position: absolute;
+  height: 200px;
+  width: 100px;
+  top: 0px;
+  left: 100px;
+  background-color: white;
+  text-align: center;
+  color: black;
+}
+.poland-rec {
+  margin: 10px;
+  width: 300px;
+  height: 200px;
+  border: solid 1px;
+  position: relative;
+  background-color: white;
+  text-align: center;
+  top: -848px;
+  left: 310px;
+}
+.poland-rec2 {
+  height: 99px;
+  width: 300px;
+  position: absolute;
+  background-color: #dc143c;
+  top: 100px;
+}
+.monaco-rec {
+  margin: 10px;
+  width: 300px;
+  height: 200px;
+  border: solid 1px;
+  position: relative;
+  background-color: #ce1126;
+  text-align: center;
+  top: -1060px;
+  left: 620px;
+  color: white;
+  border: solid black 1px;
+}
+.monaco-rec2 {
+  height: 100px;
+  width: 300px;
+  position: absolute;
+  background-color: white;
+  top: 100px;
+}
+.INDONESIA-rec {
+  margin: 10px;
+  width: 300px;
+  height: 200px;
+  border: solid 1px;
+  position: relative;
+  background-color: #ce1126;
+  text-align: center;
+  top: -1272px;
+  left: 930px;
+  color: white;
+  border: solid black 1px;
+}
+.INDONESIA-rec2 {
+  height: 100px;
+  width: 300px;
+  position: absolute;
+  background-color: white;
+  top: 100px;
+}
+.AUSTRIA-rec {
+  margin: 10px;
+  width: 300px;
+  height: 200px;
+  position: relative;
+  text-align: center;
+  background-color: #ed2939;
+  color: aliceblue;
+  top: -1273px;
+  left: 0px;
+  border: solid 1px black;
+}
+.AUSTRIA-rec2 {
+  position: absolute;
+  background-color: aliceblue;
+  height: 60px;
+  width: 300px;
+  top: 70px;
+}
+.bangla-rec {
+  margin: 10px;
+  width: 300px;
+  height: 200px;
+  background-color: #006a4e;
+  border: solid black 1px;
+  position: relative;
+  text-align: center;
+  top: -1485px;
+  left: 310px;
+  color: white;
+}
+.bangla-circle {
+  height: 100px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  background-color: #f42a41;
+  position: absolute;
+  left: 100px;
+  top: 50px;
+}
